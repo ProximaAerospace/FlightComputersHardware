@@ -1,0 +1,177 @@
+(footprint "BT2.0_2P_2.00mm_Vertical"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "BetaFPV BT2.0 2-pin power connector (male), 2.0 mm pin pitch, vertical through-hole. Dimensions from BetaFPV BT2.0 drawing: body 4.2 x 6.0 x 8.0 mm, pin dia 1.3 mm, pin pitch 2.0 mm, pin 1 (+) at the square end")
+	(tags "connector BT2.0 BetaFPV battery 1S lipo 2.0mm vertical")
+	(property "Reference" "REF**"
+		(at 1 3.9 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(hide yes)
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.2)
+			)
+		)
+	)
+	(property "Value" "BT2.0_2P"
+		(at 1 -4.2 0)
+		(layer "F.Fab")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -2.1 -2.2)
+		(end 1.9 -2.2)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "55486cca-4570-4d90-abd1-737e18fe4ec2")
+	)
+	(fp_arc
+		(start 1.9 -2.2)
+		(mid 4.1 0)
+		(end 1.9 2.2)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "70e2f79e-fce8-4de0-bb1f-87038462388a")
+	)
+	(fp_line
+		(start 1.9 2.2)
+		(end -2.1 2.2)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "7ad22d54-0115-4876-8f42-0f32f52b56b8")
+	)
+	(fp_line
+		(start -2.1 2.2)
+		(end -2.1 -2.2)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "3386a53b-9302-4da7-bdb2-0a5e710ca72a")
+	)
+	(fp_line
+		(start -2 -2.1)
+		(end 1.9 -2.1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "1ec2d64f-0c1a-45dd-81ed-e833e3d013c8")
+	)
+	(fp_arc
+		(start 1.9 -2.1)
+		(mid 4.0 0)
+		(end 1.9 2.1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "61e4f959-31b4-4ace-b56d-5f299c010cf0")
+	)
+	(fp_line
+		(start 1.9 2.1)
+		(end -2 2.1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "7977970a-6bd1-44eb-aa70-c9c45c8857fe")
+	)
+	(fp_line
+		(start -2 2.1)
+		(end -2 -2.1)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "0a7ae757-cb27-4f60-8991-c80d6b19ea59")
+	)
+	(fp_rect
+		(start -2.25 -2.35)
+		(end 4.25 2.35)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "233ca63c-5f86-4a9b-9340-75108f68dc64")
+	)
+	(pad "1" thru_hole circle
+		(at 0 0)
+		(size 1.8 1.8)
+		(drill 1.5)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(pinfunction "Pin_1_1")
+		(pintype "passive")
+		(uuid "de48ee04-97e4-4914-a9b0-41224d6f2c90")
+	)
+	(pad "2" thru_hole circle
+		(at 2 0)
+		(size 1.8 1.8)
+		(drill 1.5)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(pinfunction "Pin_2_2")
+		(pintype "passive")
+		(uuid "76981927-3b03-4151-9916-a2c855fe348e")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3D Models/BT2.0_2P_2.00mm_Vertical.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
