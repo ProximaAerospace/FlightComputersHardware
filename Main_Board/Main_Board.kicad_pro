@@ -688,7 +688,7 @@
         "uuid": "7481738f-7c20-40bb-99b0-6ccd4168db33"
       }
     ],
-    "used_designators": "#FLG1-2,#PWR65-68,#PWR71-73,#PWR75,#PWR77-81,#PWR83-86,#PWR97-104,#PWR106,BT1,C27-30,C44,D9-10,J5,NT1,Q4,R6,R30,R42-47,U8-12",
+    "used_designators": "#FLG1-2,#PWR65-68,#PWR71-73,#PWR75,#PWR77-81,#PWR83-86,#PWR97-104,#PWR106-107,#PWR110-111,#PWR117-125,BT1,C27-30,C44-46,D9-10,J5,J9-10,NT1,Q4,Q11-14,R6,R30,R42-47,R61-70,U8-12",
     "variants": []
   },
   "sheets": [
@@ -727,18 +727,6 @@
     [
       "9134e59b-c18f-4136-baaa-a4c593015be7",
       "UART_RS485_Transciever"
-    ],
-    [
-      "a9efd6b0-2353-4b74-9b2e-55e0801cf9fc",
-      "Pyro_Channels (page 10)"
-    ],
-    [
-      "cd6734be-dc35-4322-bfb0-ed11c8242097",
-      "Pyro_Channel1"
-    ],
-    [
-      "8a13c8a5-8054-4bf0-abea-4a33e90adbcf",
-      "Pyro_Channel2"
     ]
   ],
   "text_variables": {},

@@ -4406,16 +4406,6 @@
 	)
 	(wire
 		(pts
-			(xy 173.99 73.66) (xy 170.18 73.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "77ffa2c0-5f38-43b9-a38c-0033a3ff91b9")
-	)
-	(wire
-		(pts
 			(xy 248.92 49.53) (xy 248.92 48.26)
 		)
 		(stroke
@@ -4493,16 +4483,6 @@
 			(type default)
 		)
 		(uuid "887345cb-3cc7-4199-9fc9-8fb675f79bfa")
-	)
-	(wire
-		(pts
-			(xy 110.49 58.42) (xy 114.3 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "89aec037-3108-4d02-90f3-b2be41a6ae61")
 	)
 	(wire
 		(pts
@@ -4606,16 +4586,6 @@
 	)
 	(wire
 		(pts
-			(xy 110.49 66.04) (xy 114.3 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9a31eac7-b2f0-4572-b4eb-81f9643867d2")
-	)
-	(wire
-		(pts
 			(xy 123.19 93.98) (xy 129.54 93.98)
 		)
 		(stroke
@@ -4676,16 +4646,6 @@
 	)
 	(wire
 		(pts
-			(xy 162.56 73.66) (xy 160.02 73.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a79623e8-c872-4132-96d2-38f8551bbe23")
-	)
-	(wire
-		(pts
 			(xy 212.09 138.43) (xy 198.12 138.43)
 		)
 		(stroke
@@ -4703,16 +4663,6 @@
 			(type default)
 		)
 		(uuid "b29570cc-310b-49aa-87ff-f66cf7da9e3e")
-	)
-	(wire
-		(pts
-			(xy 121.92 63.5) (xy 129.54 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b4312334-f96b-4aac-8328-fe849248fbea")
 	)
 	(wire
 		(pts
@@ -4806,16 +4756,6 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 66.04) (xy 129.54 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cb17f900-5de9-4a4d-a076-d008adbcd19d")
-	)
-	(wire
-		(pts
 			(xy 53.34 73.66) (xy 55.88 73.66)
 		)
 		(stroke
@@ -4886,16 +4826,6 @@
 	)
 	(wire
 		(pts
-			(xy 121.92 58.42) (xy 129.54 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "dcdaa01a-2dd0-452f-9b21-9177c48c24bb")
-	)
-	(wire
-		(pts
 			(xy 80.01 68.58) (xy 80.01 86.36)
 		)
 		(stroke
@@ -4963,16 +4893,6 @@
 			(type default)
 		)
 		(uuid "e703c717-a56b-474d-802a-5dab02aec432")
-	)
-	(wire
-		(pts
-			(xy 110.49 63.5) (xy 114.3 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e89f8e0f-ff95-4973-9b06-1e90356f88ff")
 	)
 	(wire
 		(pts
@@ -5260,39 +5180,6 @@
 		)
 		(uuid "69665629-6555-4c48-89d1-31b42a360572")
 	)
-	(hierarchical_label "PYRO2_CONTINUITY"
-		(shape input)
-		(at 173.99 73.66 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "73e215bb-1303-415c-a149-691348c4f3e8")
-	)
-	(hierarchical_label "PYRO1_CONTINUITY"
-		(shape input)
-		(at 110.49 58.42 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "9488bd7d-00d3-4d6f-8729-200325251f1c")
-	)
-	(hierarchical_label "PYRO1"
-		(shape output)
-		(at 110.49 63.5 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "9c758210-ca25-4112-b64d-d6af3e753d32")
-	)
 	(hierarchical_label "MODULE_BUS_RX"
 		(shape input)
 		(at 107.95 93.98 180)
@@ -5325,17 +5212,6 @@
 			(justify right)
 		)
 		(uuid "b62af4c7-0f83-4bba-b527-e5b0c56cbda9")
-	)
-	(hierarchical_label "PYRO2"
-		(shape output)
-		(at 110.49 66.04 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right)
-		)
-		(uuid "b742d3c7-6ca1-4c77-bdec-636b454c2dae")
 	)
 	(hierarchical_label "MODULE_BUS_TX"
 		(shape output)
@@ -5498,86 +5374,6 @@
 			(project "Main_Board"
 				(path "/7481738f-7c20-40bb-99b0-6ccd4168db33/cbc83c60-d43e-479b-a6b3-ba8e24d176e0"
 					(reference "#PWR0102")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 166.37 73.66 90)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "0b4953a2-9732-4875-9b2d-fd9dbf3ea439")
-		(property "Reference" "R41"
-			(at 166.116 71.374 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100R"
-			(at 166.624 69.342 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 166.37 71.882 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 166.37 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 166.37 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9785c13d-94d0-4ddf-aa22-a6d836a68980")
-		)
-		(pin "2"
-			(uuid "edaab362-bc3d-483f-b87d-4d474b235464")
-		)
-		(instances
-			(project "Main_Board"
-				(path "/7481738f-7c20-40bb-99b0-6ccd4168db33/cbc83c60-d43e-479b-a6b3-ba8e24d176e0"
-					(reference "R41")
 					(unit 1)
 				)
 			)
@@ -6838,86 +6634,6 @@
 			(project "Main_Board"
 				(path "/7481738f-7c20-40bb-99b0-6ccd4168db33/cbc83c60-d43e-479b-a6b3-ba8e24d176e0"
 					(reference "#FLG33")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 118.11 58.42 270)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "3af48f98-56d5-4299-bd69-aa30edca130e")
-		(property "Reference" "R40"
-			(at 120.396 56.134 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100R"
-			(at 115.57 56.134 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 118.11 60.198 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 118.11 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 118.11 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "0b124d92-5072-41c7-8bad-77fe33a60c10")
-		)
-		(pin "2"
-			(uuid "f3970d9c-099c-40e7-a508-05f3e8271158")
-		)
-		(instances
-			(project "Main_Board"
-				(path "/7481738f-7c20-40bb-99b0-6ccd4168db33/cbc83c60-d43e-479b-a6b3-ba8e24d176e0"
-					(reference "R40")
 					(unit 1)
 				)
 			)
@@ -8872,86 +8588,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 118.11 63.5 270)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "99b6c2b4-d303-44c4-8e45-d4dd04034aab")
-		(property "Reference" "R7"
-			(at 99.06 63.5 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100R"
-			(at 94.996 63.5 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 118.11 65.278 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 118.11 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 118.11 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "089c2b9c-640f-4786-871e-3a895ddde0b9")
-		)
-		(pin "2"
-			(uuid "5bc242ea-e424-4707-850a-679226306ea1")
-		)
-		(instances
-			(project "Main_Board"
-				(path "/7481738f-7c20-40bb-99b0-6ccd4168db33/cbc83c60-d43e-479b-a6b3-ba8e24d176e0"
-					(reference "R7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 55.88 177.8 0)
 		(unit 1)
@@ -9257,86 +8893,6 @@
 			(project "Main_Board"
 				(path "/7481738f-7c20-40bb-99b0-6ccd4168db33/cbc83c60-d43e-479b-a6b3-ba8e24d176e0"
 					(reference "#PWR06")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 118.11 66.04 270)
-		(mirror x)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "a3b49090-eba1-4b80-b75c-51ac5a36db43")
-		(property "Reference" "R8"
-			(at 99.06 66.04 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100R"
-			(at 94.996 66.04 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 118.11 67.818 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 118.11 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 118.11 66.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9b2cbdce-0f32-48a0-a5f5-224846031bd7")
-		)
-		(pin "2"
-			(uuid "fb6cf602-6bf5-4f96-a421-f7756c4f6cec")
-		)
-		(instances
-			(project "Main_Board"
-				(path "/7481738f-7c20-40bb-99b0-6ccd4168db33/cbc83c60-d43e-479b-a6b3-ba8e24d176e0"
-					(reference "R8")
 					(unit 1)
 				)
 			)

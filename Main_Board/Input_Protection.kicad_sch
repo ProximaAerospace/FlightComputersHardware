@@ -2514,17 +2514,6 @@
 				(justify right)
 			)
 		)
-		(property "PN" "DRV5033AJQDBZ"
-			(at 116.078 114.0459 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
 			(at 101.6 104.14 0)
 			(hide yes)
@@ -2549,6 +2538,17 @@
 		)
 		(property "Description" "±6.9 / ±3.5 mT, 20-kHz, 2-38V, SOT-23"
 			(at 101.6 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "DRV5033AJQDBZ"
+			(at 116.078 114.0459 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

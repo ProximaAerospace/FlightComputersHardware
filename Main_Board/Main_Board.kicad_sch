@@ -812,16 +812,6 @@
 	)
 	(wire
 		(pts
-			(xy 161.29 110.49) (xy 176.53 110.49)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "16f55f35-8c7a-43a6-a532-b04d971c2e50")
-	)
-	(wire
-		(pts
 			(xy 105.41 111.76) (xy 111.76 111.76)
 		)
 		(stroke
@@ -899,16 +889,6 @@
 			(type default)
 		)
 		(uuid "536c89b8-8b19-4bed-a4ad-b55d0816fd22")
-	)
-	(wire
-		(pts
-			(xy 161.29 105.41) (xy 176.53 105.41)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5d082229-ca10-45e5-aeaf-e87992f7bb2d")
 	)
 	(wire
 		(pts
@@ -1052,16 +1032,6 @@
 	)
 	(wire
 		(pts
-			(xy 161.29 107.95) (xy 176.53 107.95)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9c483b64-0755-4d55-a150-a5abe7cea4a4")
-	)
-	(wire
-		(pts
 			(xy 111.76 92.71) (xy 106.68 92.71)
 		)
 		(stroke
@@ -1079,16 +1049,6 @@
 			(type default)
 		)
 		(uuid "aed8f692-e893-4ae0-867a-5b5bf686a822")
-	)
-	(wire
-		(pts
-			(xy 161.29 113.03) (xy 176.53 113.03)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b175a592-f858-47d8-9404-a5218028030c")
 	)
 	(wire
 		(pts
@@ -2456,94 +2416,8 @@
 		)
 	)
 	(sheet
-		(at 176.53 101.6)
-		(size 26.67 15.24)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "a9efd6b0-2353-4b74-9b2e-55e0801cf9fc")
-		(property "Sheetname" "Pyro_Channels (page 10)"
-			(at 176.53 100.8884 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "Piro_Channels.kicad_sch"
-			(at 176.53 117.4246 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(pin "PYRO1_INPUT" input
-			(at 176.53 105.41 180)
-			(uuid "b127b1af-fbca-4c38-aa47-dacc82204bb9")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "PYRO2_INPUT" input
-			(at 176.53 107.95 180)
-			(uuid "093a66e8-907b-49bc-a66c-cc3cf61f4f76")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "PYRO2_CONTINUITY" output
-			(at 176.53 113.03 180)
-			(uuid "db8c6386-72bf-47ef-a851-2e1acf490e51")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "PYRO1_CONTINUITY" output
-			(at 176.53 110.49 180)
-			(uuid "c6ac36d5-efd0-4bc1-9e3d-207f4dbf46ec")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(instances
-			(project "Main_Board"
-				(path "/7481738f-7c20-40bb-99b0-6ccd4168db33"
-					(page "10")
-				)
-			)
-		)
-	)
-	(sheet
 		(at 111.76 87.63)
-		(size 49.53 29.21)
+		(size 27.94 29.21)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -2679,46 +2553,6 @@
 				(justify left)
 			)
 		)
-		(pin "PYRO1" output
-			(at 161.29 105.41 0)
-			(uuid "71d43ab6-e6d7-4fce-bbbd-c8dc316f2ec3")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "PYRO2" output
-			(at 161.29 107.95 0)
-			(uuid "4c0e05fa-24dd-468a-95d1-1df534a7dd72")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "PYRO1_CONTINUITY" input
-			(at 161.29 110.49 0)
-			(uuid "01437e89-6677-48da-b611-d454a5abb8e8")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "PYRO2_CONTINUITY" input
-			(at 161.29 113.03 0)
-			(uuid "e31b1eb3-43c9-41b9-b14b-fe0f6d77a6da")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
 		(instances
 			(project "Main_Board"
 				(path "/7481738f-7c20-40bb-99b0-6ccd4168db33"
@@ -2729,7 +2563,7 @@
 	)
 	(sheet
 		(at 111.76 127)
-		(size 26.67 15.24)
+		(size 27.94 15.24)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
