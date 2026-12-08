@@ -1,0 +1,27 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP NE555DR
+D Single Precision Timer
+K
+F http://www.ti.com/lit/ds/symlink/ne555.pdf
+$ENDCMP
+#
+$CMP TPS25200DRVR
+D 6.5 V/2.8 A eFuse with Overvoltage Clamp
+K
+F http://www.ti.com/general/docs/suppproductinfo.tsp?distId=10&gotoUrl=http%3A%2F%2Fwww.ti.com%2Flit%2Fgpn%2Ftps25200
+$ENDCMP
+#
+$CMP CDSOT23-SM712
+D TVS Diode Dual Bi-Dir 7/12V 30KV SOT23 Bourns CDSOT23-SM712 Dual Bi-Directional TVS Diode, 400W peak, 3-Pin SOT-23
+K
+F http://uk.rs-online.com/web/p/products/7673728
+$ENDCMP
+#
+$CMP 15EDGVC-3.5-02P-14-00A_H_
+D Pluggable male terminal block 15EDGVC-3.5-02P-14-00AH, 2-ways, vertical header, pitch 3.50mm
+K
+F https://imrad.com.ua/userdata/modules/productFiles/file_R8soAsQ.pdf
+$ENDCMP
+#
+#End Doc Library
