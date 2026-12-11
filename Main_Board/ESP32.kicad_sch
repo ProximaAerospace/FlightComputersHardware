@@ -4845,7 +4845,7 @@
 	)
 	(wire
 		(pts
-			(xy 67.31 143.51) (xy 59.69 143.51)
+			(xy 74.93 143.51) (xy 59.69 143.51)
 		)
 		(stroke
 			(width 0)
@@ -5074,12 +5074,12 @@
 		(uuid "758b96c1-a4b7-4e7b-acef-642885a85180")
 	)
 	(label "ESP32_EN"
-		(at 67.31 143.51 0)
+		(at 74.93 143.51 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "850a8032-8de7-47dd-ad6b-3b2e35156a85")
 	)

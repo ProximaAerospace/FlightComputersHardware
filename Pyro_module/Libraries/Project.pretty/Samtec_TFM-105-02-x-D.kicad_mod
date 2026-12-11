@@ -1,0 +1,291 @@
+(footprint "Samtec_TFM-105-02-x-D"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Samtec TFM Tiger Eye terminal strip, 1.27mm pitch, 2x05, surface mount, vertical, 5.72mm body (TFM-105-02-x-D), mates with SFM-105-02-x-D at 6.35mm stack height, https://suddendocs.samtec.com/prints/tfm-1xx-x2-xxx-d-xx-footprint.pdf")
+	(tags "Samtec TFM Tiger Eye 1.27mm 2x05 SMD header board-to-board")
+	(property "Reference" "REF**"
+		(at 0 -4.4 0)
+		(layer "F.SilkS")
+		(uuid "8e0f1e81-2017-4f55-a277-f93ed2acac37")
+		(effects
+			(font
+				(size 1.0 1.0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "Samtec_TFM-105-02-x-D"
+		(at 0 4.4 0)
+		(layer "F.Fab")
+		(uuid "3ec9f415-4941-4baa-afaf-a6496733122f")
+		(effects
+			(font
+				(size 1.0 1.0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://suddendocs.samtec.com/catalog_english/tfm.pdf"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "98e98f4b-93e6-42af-b65a-e18bfbcde504")
+		(effects
+			(font
+				(size 1.0 1.0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" "Samtec TFM Tiger Eye terminal strip, 1.27mm pitch, 2x05, surface mount, vertical, 5.72mm body (TFM-105-02-x-D), mates with SFM-105-02-x-D at 6.35mm stack height, https://suddendocs.samtec.com/prints/tfm-1xx-x2-xxx-d-xx-footprint.pdf"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "af889f3b-050d-466b-a16e-d9b4bf93b579")
+		(effects
+			(font
+				(size 1.0 1.0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -4.875 -2.97)
+		(end -3.21 -2.97)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "860054bc-17e5-4c35-acb4-60808169d630")
+	)
+	(fp_line
+		(start 3.21 -2.97)
+		(end 4.875 -2.97)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "dabfccc0-412b-4124-9c1e-f1ffd721d339")
+	)
+	(fp_line
+		(start -4.875 2.97)
+		(end -3.21 2.97)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5abcc13a-6f5b-4d2e-bda3-65286f11739c")
+	)
+	(fp_line
+		(start 3.21 2.97)
+		(end 4.875 2.97)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ad35c08c-d5c8-4996-aeef-dbb3c7f0a1e8")
+	)
+	(fp_line
+		(start -4.875 -2.97)
+		(end -4.875 2.97)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "084a0444-2a57-4fab-b2a5-9ec9704a7a23")
+	)
+	(fp_line
+		(start 4.875 -2.97)
+		(end 4.875 2.97)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b3f4ca94-d063-4071-895a-cdae5241c96a")
+	)
+	(fp_circle
+		(center -3.6 3.35)
+		(end -3.45 3.35)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "3cdf3b54-6f67-48c3-9e6e-0258b6c4e4a3")
+	)
+	(fp_line
+		(start -3.965 2.86)
+		(end -4.765 2.06)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "9c9799e4-16e1-4e6d-b9a7-8831a4ca4566")
+	)
+	(fp_line
+		(start -4.765 2.06)
+		(end -4.765 -2.86)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "de1e9886-be15-4872-a914-d3ad7019f4b6")
+	)
+	(fp_line
+		(start -4.765 -2.86)
+		(end 4.765 -2.86)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "a65e9f0c-8fc5-4b42-bebe-699d1c5c46fb")
+	)
+	(fp_line
+		(start 4.765 -2.86)
+		(end 4.765 2.86)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "33067308-1aff-451e-89a0-acc916274932")
+	)
+	(fp_line
+		(start 4.765 2.86)
+		(end -3.965 2.86)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "e264b9f9-192f-4540-8b88-e7cbc81ab571")
+	)
+	(fp_rect
+		(start -3.495 -1.97)
+		(end 3.495 1.97)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "95a333b2-275e-413c-99ce-e8cf287c69e9")
+	)
+	(fp_rect
+		(start -5.01 -3.6)
+		(end 5.01 3.6)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "e83a3738-5ef6-4b2b-b04d-5d19c4546bca")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "2d4d3f3b-1fcd-4694-a990-43a83925662b")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(pad "1" smd roundrect
+		(at -2.54 1.715)
+		(size 0.74 2.92)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.1)
+		(uuid "dcf2252a-092f-4271-be1c-c8b46dd343ed")
+	)
+	(pad "2" smd roundrect
+		(at -2.54 -1.715)
+		(size 0.74 2.92)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.1)
+		(uuid "bb31c75f-e35a-4daf-8710-162ff149966c")
+	)
+	(pad "3" smd roundrect
+		(at -1.27 1.715)
+		(size 0.74 2.92)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.1)
+		(uuid "869a8add-c43f-4801-ab62-7379f630a3ee")
+	)
+	(pad "4" smd roundrect
+		(at -1.27 -1.715)
+		(size 0.74 2.92)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.1)
+		(uuid "b21c2579-1a1b-4493-9356-cea7742e82b4")
+	)
+	(pad "5" smd roundrect
+		(at 0 1.715)
+		(size 0.74 2.92)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.1)
+		(uuid "cf242fa5-2f73-4319-812e-dcc52ed822e7")
+	)
+	(pad "6" smd roundrect
+		(at 0 -1.715)
+		(size 0.74 2.92)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.1)
+		(uuid "cc7c4a42-99b7-4b86-a758-e5d41dcaa627")
+	)
+	(pad "7" smd roundrect
+		(at 1.27 1.715)
+		(size 0.74 2.92)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.1)
+		(uuid "f8f554e7-2ff1-4b9c-a279-f90bc05e7971")
+	)
+	(pad "8" smd roundrect
+		(at 1.27 -1.715)
+		(size 0.74 2.92)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.1)
+		(uuid "fe2c9f23-7199-4ff5-8093-c1481d7e6dcd")
+	)
+	(pad "9" smd roundrect
+		(at 2.54 1.715)
+		(size 0.74 2.92)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.1)
+		(uuid "2b272fff-37db-43bb-812a-796169168d40")
+	)
+	(pad "10" smd roundrect
+		(at 2.54 -1.715)
+		(size 0.74 2.92)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.1)
+		(uuid "25fcd21d-4fa8-4e66-9b48-62577b27eb96")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/3D Models/Samtec_TFM-105-02-x-D.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)
