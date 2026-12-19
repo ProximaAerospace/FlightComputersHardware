@@ -1,2 +1,3 @@
 
-/Main_Board
+# KiCad lock files
+*.lck
